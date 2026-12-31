@@ -1,9 +1,9 @@
-# IPL Beta Auction — Real-Time 3D Multiplayer Cricket Auction
+# IPL Player Auction — Real-Time Multiplayer Cricket Auction
 
-Multiplayer IPL auction platform powered by Socket.io server-authoritative timers, PlayCanvas 3D stadium visuals, room sync, squad rules, and MongoDB persistence.
+Multiplayer IPL auction platform powered by Socket.IO server-authoritative timers, editorial auction bidding terminal, room sync, squad rules, and MongoDB persistence.
 
 - **Live App:** [ipl-frem.onrender.com](https://ipl-frem.onrender.com/)
-- **Tech Stack:** React 18, TypeScript, PlayCanvas, Socket.io, Express, MongoDB
+- **Tech Stack:** React 18, TypeScript, Socket.IO, Express, MongoDB
 
 ## Developer
 **Neeraj Yadav** — B.Sc. Computer Science (2024–2027), Thakur College of Science & Commerce, Mumbai  
